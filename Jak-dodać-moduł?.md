@@ -4,7 +4,9 @@
 
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/43754817/5b3fc470-d75d-46d2-890e-689c2b49446e)
 
-![image](https://github.com/Lorn-Hukka/info-kiosk/assets/43754817/07b8552c-f598-446b-afc2-160a545e4c1e)
+![image](https://github.com/Lorn-Hukka/info-kiosk/assets/50033807/1877974b-00ea-4c38-b035-3ca936b8ca94)
+
+![image](https://github.com/Lorn-Hukka/info-kiosk/assets/50033807/fcda24dc-d454-4c9d-9be8-d797df89a106)
 
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/43754817/af27b61f-90e6-4ad3-80d3-0b6e0733ac49)
 

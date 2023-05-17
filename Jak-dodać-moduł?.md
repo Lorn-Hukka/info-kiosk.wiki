@@ -8,6 +8,7 @@
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/50033807/1877974b-00ea-4c38-b035-3ca936b8ca94)
 
 Na przykład:
+
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/50033807/fcda24dc-d454-4c9d-9be8-d797df89a106)
 
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/43754817/af27b61f-90e6-4ad3-80d3-0b6e0733ac49)

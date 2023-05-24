@@ -5,7 +5,10 @@
 ![image](https://github.com/Lorn-Hukka/info-kiosk/assets/43754817/5b3fc470-d75d-46d2-890e-689c2b49446e)
 
 **Uwaga! Należy pamiętać o zmianie folderu na SRC**
-![image](https://github.com/Lorn-Hukka/info-kiosk/assets/50033807/1877974b-00ea-4c38-b035-3ca936b8ca94)
+
+![image](![image](https://github.com/Lorn-Hukka/info-kiosk/assets/33185107/56f1fd1c-846a-47cc-8592-84123d2757c3))
+
+Nasz wzór nazewnictwa dla modułów to InfoKiosk.Modules.NazwaModulu. Stosujemy tutaj PascalCase
 
 Na przykład:
 
